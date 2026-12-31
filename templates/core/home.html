@@ -1,0 +1,57 @@
+
+{% extends 'core/base.html' %}
+
+{% block title %}Home | Train Denver Connect{% endblock %}
+
+{% block content %}
+
+<section class="hero">
+    <div class="hero-content">
+        <h1>BUILD YOUR BODY.<br>TRANSFORM YOUR LIFE.</h1>
+
+        <p>
+            Start your fitness journey with professional coaches,
+            personalized workouts and flexible training programs.
+        </p>
+
+        <a href="{% url 'programs' %}" class="btn">
+            Explore Programs
+        </a>
+
+        <a href="/accounts/register/" class="btn">
+            Join Now
+        </a>
+    </div>
+</section>
+
+<section class="section">
+    <h2>Welcome to Train Denver Connect</h2>
+    <p>
+        We help members achieve their fitness goals through
+        expert coaching, structured workout plans and
+        personalized training sessions.
+    </p>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>Personal Training</h3>
+            <p>Individual fitness guidance from professional coaches.</p>
+        </div>
+
+        <div class="card">
+            <h3>Strength Training</h3>
+            <p>Build strength and improve your physical performance.</p>
+        </div>
+
+        <div class="card">
+            <h3>Fitness Programs</h3>
+            <p>Choose training programs according to your goals.</p>
+        </div>
+    </div>
+</section>
+
+{% endblock %}
